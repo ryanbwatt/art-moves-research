@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Art Moves weekly research",
+  "type": "object",
+  "required": ["schema_version", "date", "window", "generated_at", "generator", "sales", "fair_acquisitions", "unsold_notable", "upcoming", "gaps"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "date": { "$ref": "#/$defs/date" },
+    "window": {
+      "type": "object",
+      "required": ["start", "end"],
+      "properties": { "start": { "$ref": "#/$defs/date" }, "end": { "$ref": "#/$defs/date" } }
+    },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "generator": { "type": "string" },
+    "sales": { "type": "array", "items": { "$ref": "#/$defs/sale" } },
+    "fair_acquisitions": { "type": "array", "items": { "$ref": "#/$defs/fair_acquisition" } },
+    "unsold_notable": { "type": "array", "items": { "$ref": "#/$defs/unsold" } },
+    "upcoming": { "type": "array", "items": { "$ref": "#/$defs/upcoming" } },
+    "gaps": { "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "date": { "type": "string", "format": "date" },
+    "amount": { "type": ["number", "null"] },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "https_uri": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["url", "publisher", "type"],
+        "properties": {
+          "url": { "$ref": "#/$defs/https_uri" },
+          "publisher": { "type": "string" },
+          "type": { "enum": ["primary", "press"] }
+        }
+      }
+    },
+    "sale": {
+      "type": "object",
+      "required": ["house", "sale_date", "maker", "title", "category", "currency", "price_basis", "story_angle", "sources"],
+      "properties": {
+        "house": { "type": "string" },
+        "sale_date": { "$ref": "#/$defs/date" },
+        "maker": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "enum": ["fine_art", "watches", "jewelry", "cars", "design", "fashion"] },
+        "currency": { "$ref": "#/$defs/currency" },
+        "price_basis": { "enum": ["hammer", "premium"] },
+        "story_angle": { "type": "string" },
+        "sources": { "$ref": "#/$defs/sources" },
+        "lot": { "anyOf": [{ "type": "string" }, { "type": "integer" }, { "type": "null" }] },
+        "price_hammer": { "$ref": "#/$defs/amount" },
+        "price_with_premium": { "$ref": "#/$defs/amount" },
+        "estimate_low": { "$ref": "#/$defs/amount" },
+        "estimate_high": { "$ref": "#/$defs/amount" },
+        "guarantee": { "enum": ["none", "house", "third_party", "irrevocable_bid", "guaranteed", "unknown"] },
+        "buyer": { "type": ["string", "null"] },
+        "buyer_source": { "anyOf": [{ "$ref": "#/$defs/https_uri" }, { "type": "null" }] },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "fair_acquisition": {
+      "type": "object",
+      "required": ["fair", "gallery", "artist", "title", "price_type", "sources"],
+      "properties": {
+        "fair": { "type": "string" },
+        "gallery": { "type": "string" },
+        "artist": { "type": "string" },
+        "title": { "type": "string" },
+        "price_reported": { "type": "string" },
+        "price_type": { "enum": ["sale", "range", "undisclosed"] },
+        "sources": { "$ref": "#/$defs/sources" }
+      }
+    },
+    "unsold": {
+      "type": "object",
+      "required": ["house", "sale_date", "maker", "title", "sources"],
+      "properties": {
+        "house": { "type": "string" },
+        "sale_date": { "$ref": "#/$defs/date" },
+        "maker": { "type": "string" },
+        "title": { "type": "string" },
+        "estimate_low": { "$ref": "#/$defs/amount" },
+        "estimate_high": { "$ref": "#/$defs/amount" },
+        "currency": { "$ref": "#/$defs/currency" },
+        "sources": { "$ref": "#/$defs/sources" }
+      }
+    },
+    "upcoming": {
+      "type": "object",
+      "required": ["date", "house", "sale", "why"],
+      "properties": {
+        "date": { "$ref": "#/$defs/date" },
+        "house": { "type": "string" },
+        "sale": { "type": "string" },
+        "why": { "type": "string" }
+      }
+    }
+  }
+}

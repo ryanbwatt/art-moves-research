@@ -1,0 +1,31 @@
+name: validate
+on:
+  push:
+    paths: ['research/**.json']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate changed research files
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # Changed files since the last push; all files if there is no usable previous commit.
+          if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            git diff -z --name-only --diff-filter=d "$BEFORE" HEAD -- 'research/*.json' > changed
+          else
+            git ls-files -z 'research/*.json' > changed
+          fi
+          status=0
+          while IFS= read -r -d '' f; do
+            npx --yes -p ajv-cli@5 -p ajv-formats ajv validate --spec=draft2020 -c ajv-formats -s schema.json -d "$f" || status=1
+          done < changed
+          exit $status

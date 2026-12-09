@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "window": { "start": "2026-11-29", "end": "2026-12-05" },
+  "generated_at": "2026-12-06T07:00:00-05:00",
+  "generator": "sample (all data is fictional)",
+  "sales": [
+    {
+      "house": "Example Auction House",
+      "sale_date": "2026-12-02",
+      "maker": "Sample Artist",
+      "title": "Untitled (Sample)",
+      "category": "fine_art",
+      "currency": "USD",
+      "price_basis": "premium",
+      "story_angle": "Placeholder angle",
+      "sources": [{ "url": "https://example.com/lot/1", "publisher": "Example", "type": "primary" }],
+      "lot": "1",
+      "price_hammer": null,
+      "price_with_premium": 125000,
+      "estimate_low": 80000,
+      "estimate_high": 120000,
+      "guarantee": "unknown",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Fictional"
+    }
+  ],
+  "fair_acquisitions": [
+    {
+      "fair": "Example Fair",
+      "gallery": "Example Gallery",
+      "artist": "Sample Artist",
+      "title": "Sample Work",
+      "price_reported": "$40,000-$60,000",
+      "price_type": "range",
+      "sources": [{ "url": "https://example.com/fair", "publisher": "Example", "type": "press" }]
+    }
+  ],
+  "unsold_notable": [
+    {
+      "house": "Example Auction House",
+      "sale_date": "2026-12-02",
+      "maker": "Sample Maker",
+      "title": "Sample Watch",
+      "estimate_low": 10000,
+      "estimate_high": 15000,
+      "currency": "CHF",
+      "sources": [{ "url": "https://example.com/lot/2", "publisher": "Example", "type": "primary" }]
+    }
+  ],
+  "upcoming": [{ "date": "2026-12-12", "house": "Example Auction House", "sale": "Sample Design Sale", "why": "Placeholder" }],
+  "gaps": ["Sample gap: one result not yet published"]
+}

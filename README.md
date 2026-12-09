@@ -1,0 +1,1 @@
+Handoff drop zone for Art Moves. Perplexity commits research/YYYY-MM-DD.json then research/YYYY-MM-DD.done every Sunday ~7 AM ET. Claude's 'Art Moves weekly issue' task reads it at 8:37 AM, verifies, and publishes to ryanbwatt/art-moves. Private: may contain unverified buyer names.
