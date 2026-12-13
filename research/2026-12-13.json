@@ -1,0 +1,869 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "generated_at": "2026-12-13T07:05:00-05:00",
+  "generator": "perplexity-art-moves-research",
+  "sales": [
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "J.M.W. Turner",
+      "title": "Rome, from Mount Aventine (c.1836)",
+      "category": "fine_art",
+      "currency": "GBP",
+      "price_basis": "premium",
+      "price_hammer": 33000000,
+      "price_with_premium": 35000000,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "The season's top Old Master priced well under what the house hoped: a guarantee that moved from house to third party before the sale, and a specialist who appears to have been the only bidder after a £25M opening.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Approx. USD 45.5M with fees (Artnet, Artlyst). Estimate reported inconsistently across outlets (about GBP 45M to 60M; 'on request'), so left null. TAN says a Sotheby's specialist, Julian Gascoigne, secured it as apparently the sole bidder; this is not a buyer name. Record in sterling, not in dollars. Previously owned by the Dalmeny (Rosebery) family per TAN.",
+      "sources": [
+        {
+          "url": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys",
+          "publisher": "The Art Newspaper",
+          "type": "press"
+        },
+        {
+          "url": "https://artlyst.com/turners-view-of-rome-sells-below-estimate-attracting-35m-at-sothebys/",
+          "publisher": "Artlyst",
+          "type": "press"
+        },
+        {
+          "url": "https://news.artnet.com/market/collectibles-old-masters-prices-2848030",
+          "publisher": "Artnet",
+          "type": "press"
+        }
+      ],
+      "guarantee": "third_party"
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "Rembrandt",
+      "title": "Study of a man with dishevelled hair, bust-length (1635)",
+      "category": "fine_art",
+      "currency": "GBP",
+      "price_basis": "premium",
+      "price_hammer": 16000000,
+      "price_with_premium": 18910000,
+      "estimate_low": 6000000,
+      "estimate_high": 8000000,
+      "lot": null,
+      "story_angle": "Estimate tripled: a once-rejected Rembrandt panel, reinstated as authentic, outran the Turner as the evening's best result against estimate.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Rejected by the Rembrandt Research Project in 1989, since reinstated (TAN). Not guaranteed per TAN. Underbidder was London dealer Danny Katz. Buyer unidentified; bidding mostly by telephone. Estimate per Whitebank; premium treatment of estimate unconfirmed.",
+      "sources": [
+        {
+          "url": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys",
+          "publisher": "The Art Newspaper",
+          "type": "press"
+        },
+        {
+          "url": "https://whitebankfineart.co.uk/news/old-masters-auction-results-london-december-2026",
+          "publisher": "Whitebank Fine Art",
+          "type": "press"
+        }
+      ],
+      "guarantee": "none"
+    },
+    {
+      "house": "Christie's",
+      "sale_date": "2026-12-08",
+      "maker": "Quentin Metsys",
+      "title": "An Old Man",
+      "category": "fine_art",
+      "currency": "GBP",
+      "price_basis": "premium",
+      "price_hammer": 9400000,
+      "price_with_premium": 11320000,
+      "estimate_low": 6000000,
+      "estimate_high": 8000000,
+      "lot": "6",
+      "story_angle": "Companion to the National Gallery's 'Ugly Duchess' sold after 11 minutes of two-bidder competition, a world auction record for the artist; Christie's hints the buyer may become known, possibly an institution.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "USD 14,659,400 per Christie's. Won by a telephone bidder via Andrew Fletcher. Sale total GBP 44,388,800; highest-ever Old Masters London sell-through at Christie's. Estimate as quoted in Christie's lot page.",
+      "sources": [
+        {
+          "url": "https://press.christies.com/quentin-metsys-an-old-man-leads-christies-old-masters-evening-sale",
+          "publisher": "Christie's",
+          "type": "primary"
+        },
+        {
+          "url": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys",
+          "publisher": "The Art Newspaper",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Christie's",
+      "sale_date": "2026-12-08",
+      "maker": "Juan de Zurbarán",
+      "title": "Apples in a wicker basket, an open pomegranate on a silver plate and roses, irises and other flowers in a glass vase",
+      "category": "fine_art",
+      "currency": "GBP",
+      "price_basis": "premium",
+      "price_hammer": 4800000,
+      "price_with_premium": 5946000,
+      "estimate_low": 2500000,
+      "estimate_high": 3500000,
+      "lot": "14",
+      "story_angle": "Record for the artist, more than double the high estimate, weeks after a National Gallery show of his father Francisco; the house calls the quick turnaround 'fairly unusual'.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Third-party guarantee per TAN (one of nine in the sale).",
+      "sources": [
+        {
+          "url": "https://press.christies.com/quentin-metsys-an-old-man-leads-christies-old-masters-evening-sale",
+          "publisher": "Christie's",
+          "type": "primary"
+        },
+        {
+          "url": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys",
+          "publisher": "The Art Newspaper",
+          "type": "press"
+        }
+      ],
+      "guarantee": "third_party"
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "Albrecht Altdorfer",
+      "title": "A thickly wooded landscape with a rainbow (c.1520)",
+      "category": "fine_art",
+      "currency": "GBP",
+      "price_basis": "premium",
+      "price_hammer": 4700000,
+      "price_with_premium": 5214000,
+      "estimate_low": 3000000,
+      "estimate_high": 5000000,
+      "lot": null,
+      "story_angle": "Possibly the first independent landscape in European art, sold mid-estimate to open the Sotheby's evening.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Date of work varies by outlet (TAN: late 15th century; Whitebank: 1520).",
+      "sources": [
+        {
+          "url": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys",
+          "publisher": "The Art Newspaper",
+          "type": "press"
+        },
+        {
+          "url": "https://whitebankfineart.co.uk/news/old-masters-auction-results-london-december-2026",
+          "publisher": "Whitebank Fine Art",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "Antonio Canal (Canaletto)",
+      "title": "Pair of Venice vedute",
+      "category": "fine_art",
+      "currency": "GBP",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 3700000,
+      "estimate_low": 4000000,
+      "estimate_high": 6000000,
+      "lot": null,
+      "story_angle": "A pair of Canalettos sold under the low estimate, one of several Sotheby's lots that cleared below hopes on a night when most bidding came by phone.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Price with fees per TAN; hammer not given. Estimates normally exclude premium, so the comparison is not like for like.",
+      "sources": [
+        {
+          "url": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys",
+          "publisher": "The Art Newspaper",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-08",
+      "maker": "François-Xavier Lalanne",
+      "title": "Gorille de Sûreté I (cast of 2006, one of 12)",
+      "category": "design",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 10100000,
+      "estimate_low": 8000000,
+      "estimate_high": 12000000,
+      "lot": null,
+      "story_angle": "Anchor lot of Sotheby's first all-Lalanne sale: $41.6M against about $25M expected, every lot sold, 81% above high estimate.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Prior auction price $7.2M in Nov 2021 (HENI newsletter). Sotheby's Lalanne total for 2026 is $133.4M (Sotheby's, via Artnet). Estimate per Artnet.",
+      "sources": [
+        {
+          "url": "https://news.artnet.com/market/les-lalanne-auction-new-york-2847570",
+          "publisher": "Artnet",
+          "type": "press"
+        },
+        {
+          "url": "https://www.thewall-artgallery.com/news/79-sotheby-s-all-lalanne-sale-sells-every-lot-for-41.6-on-8-december-sotheby-s-new-york-sold-every/",
+          "publisher": "The Wall Art Gallery",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Christie's",
+      "sale_date": "2026-12-09",
+      "maker": "François-Xavier Lalanne",
+      "title": "Trio of sheep (second set, 1960s), 'Anthology of Design' sale",
+      "category": "design",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 8660000,
+      "estimate_low": 3000000,
+      "estimate_high": 5000000,
+      "lot": null,
+      "story_angle": "Provenance through dealer Alexander Iolas and a 1967 Art Institute of Chicago show; record for a flock of Lalanne sheep, almost double the 2012 flock sale of 24 for $5.7M.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Christie's reports $8.7M and calls it a series record; Artnet gives $8.66M. Single-owner French-American collection sale totalled $14.5M. Estimate per Artnet.",
+      "sources": [
+        {
+          "url": "https://news.artnet.com/market/les-lalanne-auction-new-york-2847570",
+          "publisher": "Artnet",
+          "type": "press"
+        },
+        {
+          "url": "https://press.christies.com/wp-content/uploads/2026/12/0487308bb909a1b9685473dfb4c0721c.pdf",
+          "publisher": "Christie's",
+          "type": "primary"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Phillips",
+      "sale_date": "2026-12-11",
+      "maker": "Diego Giacometti",
+      "title": "Grecque low table (1982)",
+      "category": "design",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 793300,
+      "estimate_low": 350000,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "Top lot of a $5.99M design sale that beat its high estimate; three Giacometti pieces led.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Only secondary report seen; Phillips lot page not checked. Verify before publishing.",
+      "sources": [
+        {
+          "url": "https://artsk.ai/news/phillips-design-new-york-599m-giacometti-mckie-dec2026",
+          "publisher": "ARTSK (citing Phillips results)",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Christie's",
+      "sale_date": "2026-12-09",
+      "maker": "Diego Giacometti",
+      "title": "'Caryatides' Low Table (c.1980)",
+      "category": "design",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 768000,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "Top design lot of Christie's Design sale, far above estimate.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Estimate not stated in the release.",
+      "sources": [
+        {
+          "url": "https://press.christies.com/wp-content/uploads/2026/12/0487308bb909a1b9685473dfb4c0721c.pdf",
+          "publisher": "Christie's",
+          "type": "primary"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Phillips",
+      "sale_date": "2026-12-11",
+      "maker": "Judy Kensley McKie",
+      "title": "Female vessel (1994)",
+      "category": "design",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 167700,
+      "estimate_low": 10000,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "A $10,000-estimate vessel made $167,700, reported as 1,577% above the low estimate.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Below the $250k design threshold; included as a wild multiple. Single secondary source; verify.",
+      "sources": [
+        {
+          "url": "https://artsk.ai/news/phillips-design-new-york-599m-giacometti-mckie-dec2026",
+          "publisher": "ARTSK (citing Phillips results)",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-07",
+      "maker": "Patek Philippe",
+      "title": "Ref. 5374/300P-001 platinum minute repeater perpetual calendar, diamond-set (2026)",
+      "category": "watches",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 3231000,
+      "estimate_low": 2500000,
+      "estimate_high": 5000000,
+      "lot": "26",
+      "story_angle": "A watch made this year, never previously at auction, led a single-owner 'Original Owner Collection' of Pateks that made $12.8M against $9M projected.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Sale total $33,493,400, 191 of 201 lots sold. Result in lower half of estimate. Four F.P. Journe watches each topped $1M (lots 15, 16, 17, 63; individual prices not captured).",
+      "sources": [
+        {
+          "url": "https://www.hautetime.com/sothebys-important-watches-new-york-results-2026/",
+          "publisher": "Haute Time",
+          "type": "press"
+        },
+        {
+          "url": "https://www.watchpro.com/sothebys-takes-nyc-watch-auction-total-to-173m/",
+          "publisher": "WatchPro",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-07",
+      "maker": "Andersen Genève",
+      "title": "Unique minute-repeating worldtimer (c.1992), made for an Italian collector",
+      "category": "watches",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 409600,
+      "estimate_low": null,
+      "estimate_high": 120000,
+      "lot": null,
+      "story_angle": "A bespoke 1992 worldtimer sold at more than three times its high estimate.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Under the $500k watch threshold; included as a wild multiple. Low estimate not given.",
+      "sources": [
+        {
+          "url": "https://www.watchpro.com/sothebys-takes-nyc-watch-auction-total-to-173m/",
+          "publisher": "WatchPro",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-07",
+      "maker": "Breguet",
+      "title": "Classique Tourbillon ref. 3450PR/00/286 (c.1994)",
+      "category": "watches",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 320000,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "More than five times its high estimate, a reference record, for an earlier-era Breguet.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Under the $500k watch threshold; included as a wild multiple and reference record. Estimate not given by WatchPro beyond the 5x claim.",
+      "sources": [
+        {
+          "url": "https://www.watchpro.com/sothebys-takes-nyc-watch-auction-total-to-173m/",
+          "publisher": "WatchPro",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-08",
+      "maker": "JAR (Joel Arthur Rosenthal)",
+      "title": "Chalcedony ring with 10.10-carat fancy-intense orangey-pink pear diamond",
+      "category": "jewelry",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 5000000,
+      "estimate_low": null,
+      "estimate_high": 3500000,
+      "lot": null,
+      "story_angle": "From the collection of Pauline Karpidas, wife of Greek shipping magnate Dinos Karpidas; the sale made $25M with 68 of 70 lots sold.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Price taken as with premium (Sotheby's website per Rapaport). Estimate_high $3.5M per Rapaport; low not given.",
+      "sources": [
+        {
+          "url": "https://rapaport.com/news/jar-diamond-ring-from-philanthropists-collection-fetches-5m-at-sothebys/",
+          "publisher": "Rapaport",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "Unattributed (Mouawad L'Incomparable stone, reworked)",
+      "title": "Golden Canary, 303.10-carat fancy deep brownish yellow internally flawless diamond necklace",
+      "category": "jewelry",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 5370000,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "Sold at under half its $12.4M price as a loose stone in December 2022; roughly $18,000 per carat against an unpublished estimate (IDEX reported about $8M).",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Single secondary source, which cites Sotheby's, IDEX and National Jeweler. Verify against Sotheby's lot page. Sale total $32.6M. 2022 price $12.4M, unreserved against $15M-$20M estimate. Premium basis assumed.",
+      "sources": [
+        {
+          "url": "https://jameshenri.com/news/golden-canary-diamond-sells-for-5-4m-less-than-half-its-2022-price/",
+          "publisher": "James Henri",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Christie's",
+      "sale_date": "2026-12-08",
+      "maker": "Unattributed",
+      "title": "4.26-carat unheated Burmese 'pigeon blood' ruby and diamond ring",
+      "category": "jewelry",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 1856000,
+      "estimate_low": 800000,
+      "estimate_high": 1200000,
+      "lot": null,
+      "story_angle": "Top lot of a $43.5M Magnificent Jewels sale; coloured stones and signed jewels drove nine lots past $1M.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Sale 90% sold by lot; hammer 148% of low estimate.",
+      "sources": [
+        {
+          "url": "https://hauteliving.com/2026/12/christies-magnificent-jewels-new-york-results-2026/805846/",
+          "publisher": "Haute Living",
+          "type": "press"
+        },
+        {
+          "url": "https://www.christies.com/auction/--24506-nyr",
+          "publisher": "Christie's",
+          "type": "primary"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Christie's",
+      "sale_date": "2026-12-08",
+      "maker": "Tiffany & Co.",
+      "title": "Paraíba tourmaline and diamond pendant-necklace, 6.49 carats",
+      "category": "jewelry",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 1792000,
+      "estimate_low": 600000,
+      "estimate_high": 800000,
+      "lot": null,
+      "story_angle": "More than double the high estimate for a stone Tiffany was among the first to champion after 1989.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://hauteliving.com/2026/12/christies-magnificent-jewels-new-york-results-2026/805846/",
+          "publisher": "Haute Living",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Christie's",
+      "sale_date": "2026-12-08",
+      "maker": "Van Cleef & Arpels (ex Jacqueline Kennedy Onassis)",
+      "title": "Carved emerald, ruby and diamond necklace",
+      "category": "jewelry",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 230400,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "Famous-owner provenance; nearly three times its low estimate. Her gold minaudière made $153,600.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Below the $1M jewelry threshold; included for famous-owner provenance.",
+      "sources": [
+        {
+          "url": "https://hauteliving.com/2026/12/christies-magnificent-jewels-new-york-results-2026/805846/",
+          "publisher": "Haute Living",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "RM Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "McLaren",
+      "title": "2027 McLaren Mastercard Formula 1 Team MCL41, not yet built",
+      "category": "cars",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 9005000,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "A Formula 1 car sold before it exists: winner picks the Norris or Piastri chassis, gets track days, a Monaco hospitality package and meets Zak Brown.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Top lot of an Abu Dhabi sale that grossed $32,933,375. Strange object: car plus experience package. Buyer not named in the release.",
+      "sources": [
+        {
+          "url": "https://rmsothebys.com/media-center/press-releases/ad26-results/",
+          "publisher": "RM Sotheby's",
+          "type": "primary"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "RM Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "Gordon Murray Automotive",
+      "title": "2024 T.50, no. 81 of 100, unique specification",
+      "category": "cars",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 6417500,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "Single-owner UAE car in a one-off dark silver over blue tartan spec.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://rmsothebys.com/media-center/press-releases/ad26-results/",
+          "publisher": "RM Sotheby's",
+          "type": "primary"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "RM Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "Ferrari",
+      "title": "2014 LaFerrari",
+      "category": "cars",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 5348750,
+      "estimate_low": 5000000,
+      "estimate_high": 5500000,
+      "lot": null,
+      "story_angle": "A sparingly driven hybrid V12 at the low end of its estimate.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Estimate per Reimel Motorcars (dealer blog). Sports Car Digest lists it 21% below the model's median (not independently checked).",
+      "sources": [
+        {
+          "url": "https://rmsothebys.com/media-center/press-releases/ad26-results/",
+          "publisher": "RM Sotheby's",
+          "type": "primary"
+        },
+        {
+          "url": "https://www.reimelmotorcars.com/blog/this-week-in-the-market-december-7-2026",
+          "publisher": "Reimel Motorcars",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "RM Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "Lamborghini",
+      "title": "2021 Aventador SVJ Roadster",
+      "category": "cars",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 1214375,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "New auction record for the model.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://rmsothebys.com/media-center/press-releases/ad26-results/",
+          "publisher": "RM Sotheby's",
+          "type": "primary"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "Christina Stambolian (worn by Diana, Princess of Wales)",
+      "title": "The 'revenge dress', worn 29 June 1994",
+      "category": "fashion",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": 5800000,
+      "price_with_premium": 7200000,
+      "estimate_low": null,
+      "estimate_high": 300000,
+      "lot": null,
+      "story_angle": "A record for any garment at auction after 15 minutes of bidding, at nearly 19 times the high estimate; sold by a Scottish couple who bought it at Diana's 1997 charity sale.",
+      "buyer": "Museo de la Moda (Santiago, Chile)",
+      "buyer_source": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
+      "notes": "Online bidder in the room's view; Sotheby's said an 'institution'. BBC, NYT and CBC name Museo de la Moda, Santiago, confirmed by the museum to People. Reuters says collector and museum founder Jorge Yarur Bascuñán purchased it; the buyer field uses the museum. Previous record: Marilyn Monroe's dress at $4.81M. Exhibition planned June 2027 with Musée des Arts Décoratifs.",
+      "sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
+          "publisher": "BBC News",
+          "type": "press"
+        },
+        {
+          "url": "https://reuters.com/world/americas/mystery-solved-chilean-buyer-acquires-princess-dianas-revenge-dress-58-million-2026-12-11/",
+          "publisher": "Reuters",
+          "type": "press"
+        },
+        {
+          "url": "https://www.nbcbayarea.com/entertainment/entertainment-news/princess-dian-revenge-dress-sells-record-5-8-million/4188530/?os=firetv&ref=app",
+          "publisher": "NBC Bay Area",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Christie's",
+      "sale_date": "2026-12-10",
+      "maker": "Alexander McQueen",
+      "title": "Plato's Atlantis dress, unworn, identical to SS2010 runway Look 4",
+      "category": "fashion",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 332800,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "Top lot of an online Handbags & Fashion sale that totalled about $3.4M, 97% sold, with seven lots above $100,000.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "McQueen figure only from ARTSK; Christie's release confirms the sale totals and seven lots over $100k. Verify the lot on Christie's results page.",
+      "sources": [
+        {
+          "url": "https://press.christies.com/handbags-online-the-new-york-edit-totals-35-million/",
+          "publisher": "Christie's",
+          "type": "primary"
+        },
+        {
+          "url": "https://artsk.ai/news/mcqueen-platos-atlantis-dress-332800-christies-dec2026",
+          "publisher": "ARTSK",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Heritage Auctions",
+      "sale_date": "2026-12-11",
+      "maker": "Pokémon (1998 Japanese)",
+      "title": "Pikachu Illustrator card",
+      "category": "fashion",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 1687500,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "Third Pikachu Illustrator to pass $1M in December; the three together made $4.68M.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Category 'fashion' used as the closest schema bucket for memorabilia and collectibles. Single secondary source.",
+      "sources": [
+        {
+          "url": "https://collectiblesnews.com/2026/12/12/rare-pokemon-pikachu-illustrator-card-sells-for-1-6875-million-at-heritage-auctions/",
+          "publisher": "Collectibles News",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    },
+    {
+      "house": "Heritage Auctions",
+      "sale_date": "2026-12-11",
+      "maker": "Pokémon",
+      "title": "Sealed 1999 First Edition Base Set booster box",
+      "category": "fashion",
+      "currency": "USD",
+      "price_basis": "premium",
+      "price_hammer": null,
+      "price_with_premium": 1375000,
+      "estimate_low": null,
+      "estimate_high": null,
+      "lot": null,
+      "story_angle": "A sealed box at $1.375M, part of a run of seven-figure Pokémon sales.",
+      "buyer": null,
+      "buyer_source": null,
+      "notes": "Memorabilia category mapped to 'fashion'. Single secondary source.",
+      "sources": [
+        {
+          "url": "https://collectiblesnews.com/2026/12/12/sealed-1999-pokemon-first-edition-base-set-booster-box-sells-for-1-375-million-at-heritage-auctions/",
+          "publisher": "Collectibles News",
+          "type": "press"
+        }
+      ],
+      "guarantee": "unknown"
+    }
+  ],
+  "fair_acquisitions": [],
+  "unsold_notable": [
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "Guardi",
+      "title": "Venice, a view of the Lagoon (ex Thyssen-Bornemisza)",
+      "estimate_low": 600000,
+      "estimate_high": 800000,
+      "currency": "GBP",
+      "sources": [
+        {
+          "url": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys",
+          "publisher": "The Art Newspaper",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "house": "Sotheby's",
+      "sale_date": "2026-12-09",
+      "maker": "Master of Frankfurt",
+      "title": "Saint Catherine, Saint Barbara (1490-1510)",
+      "currency": "GBP",
+      "sources": [
+        {
+          "url": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys",
+          "publisher": "The Art Newspaper",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "house": "Phillips",
+      "sale_date": "2026-12-11",
+      "maker": "Marc Newson",
+      "title": "Pair of unique Extruded consoles (2010)",
+      "estimate_low": 120000,
+      "estimate_high": 180000,
+      "currency": "USD",
+      "sources": [
+        {
+          "url": "https://artsk.ai/news/phillips-design-new-york-599m-giacometti-mckie-dec2026",
+          "publisher": "ARTSK",
+          "type": "press"
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-15",
+      "house": "Sotheby's",
+      "sale": "Reason and Revolution: Extraordinary Works from a Distinguished Private Collection, Part 2",
+      "why": "Five-lot sale with about $2.4M average estimate per lot."
+    },
+    {
+      "date": "2026-12-15",
+      "house": "Christie's",
+      "sale": "Matisse on Paper: Prints & Drawings from the Matisse Family Collection",
+      "why": "Family-held collection; first look at family-to-market works in a quiet week."
+    },
+    {
+      "date": "2026-12-16",
+      "house": "Sotheby's",
+      "sale": "From the Vaults of A La Vieille Russie",
+      "why": "Dealer-vault Russian decorative arts; Fabergé-type pricing."
+    },
+    {
+      "date": "2026-12-17",
+      "house": "Sotheby's",
+      "sale": "Magnificent Judaica",
+      "why": "50 lots, about $296K average estimate."
+    }
+  ],
+  "gaps": [
+    "No fair acquisitions included: no reported fair-week acquisition with a price was verified for Dec 6-12.",
+    "Phillips New York Watch Auction XV day two (Dec 6) was not itemised beyond the top-lot coverage already in the Dec 9 file; Christie's watch sale (Dec 4) is outside this window.",
+    "Sotheby's Abu Dhabi Collectors' Week (concluded Dec 10; seven sales, $58M+): Vogue Arabia reports a Picasso 'Femme au chat assise' at $4.6M and a Warhol Ads set at $2.7M, but sale dates and price basis were not verified, so they are not in sales.",
+    "Sotheby's Dec 9 Golden Canary, Phillips Dec 11 design results, McQueen dress and Heritage Pokémon results rest on one secondary outlet each; Claude should check house results pages.",
+    "Buyers: only the Diana dress buyer is named by credible outlets. Metsys is a telephone bidder with a possible later reveal (Christie's said 'we might know more').",
+    "Guarantee status is unknown for most lots; only the Turner (third party) and Zurbarán (third party) are confirmed by The Art Newspaper.",
+    "Price basis: GBP lots are premium-inclusive with USD per outlet reports; ECB-rate conversion not done here. Hammer prices for jewels, watches and cars not published.",
+    "Phillips New York Jewels (Dec 10) top lot was $361,200, below threshold; Christie's Handbags and Phillips jewels totals only via secondary reports."
+  ]
+}
